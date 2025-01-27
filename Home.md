@@ -7,4 +7,4 @@ Welcome to the SEC-335-landing wiki!
 ### [Tech Journal](https://github.com/jamesgoode1/SEC-335-landing/blob/main/1-14-2024)
 
 ## SEC-335 Week 3
-### 
+### [Goode Activity 2.1 - Host Discovery](https://github.com/jamesgoode1/SEC-335-landing/blob/main/Goode%20Activity%202.1%20-%20Host%20Discovery)
