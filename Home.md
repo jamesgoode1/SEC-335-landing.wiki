@@ -15,4 +15,6 @@ Welcome to the SEC-335-landing wiki!
 
 [3.1 DNS Enumeration - dns-resolver](https://github.com/jamesgoode1/SEC-335-landing/blob/main/dns-resolver.bash)
 
+[Assignment 3.1 - Powershell and DNS](https://github.com/jamesgoode1/SEC-335-landing/blob/main/dns-resolver.ps1)
+
 [Reflections Week 4](https://github.com/jamesgoode1/SEC-335-landing/blob/main/Reflections%20Week%204)
