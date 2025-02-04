@@ -12,4 +12,5 @@ Welcome to the SEC-335-landing wiki!
 
 ## SEC-335 Week 4
 [3.1 DNS Enumeration - portscanner2.bash](https://github.com/jamesgoode1/SEC-335-landing/blob/main/portscanner2.bash)
+
 [3.1 DNS Enumeration - dns-resolver](https://github.com/jamesgoode1/SEC-335-landing/blob/main/dns-resolver.bash)
