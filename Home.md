@@ -21,3 +21,6 @@ Welcome to the SEC-335-landing wiki!
 
 ## SEC-335 Week 5
 [Activity 4.1 - Exploiting Cupcake](https://github.com/jamesgoode1/SEC-335-landing/blob/main/Activity%204.1%20-%20Exploiting%20Cupcake)
+
+## SEC-335 Week 6
+[5.1 Password Guessing](https://github.com/jamesgoode1/SEC-335-landing/blob/main/Lab%205.1%20password%20guessing)
