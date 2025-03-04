@@ -24,3 +24,8 @@ Welcome to the SEC-335-landing wiki!
 
 ## SEC-335 Week 6
 [5.1 Password Guessing](https://github.com/jamesgoode1/SEC-335-landing/blob/main/Lab%205.1%20password%20guessing)
+
+## SEC-335 Week 7
+
+## SEC-335 Week 8
+[Weevely and Reverse Shells](https://github.com/jamesgoode1/SEC-335-landing/blob/main/Weevely%20and%20Reverse%20Shells)
