@@ -30,3 +30,7 @@ Welcome to the SEC-335-landing wiki!
 
 ## SEC-335 Week 8
 [Weevely and Reverse Shells](https://github.com/jamesgoode1/SEC-335-landing/blob/main/Weevely%20and%20Reverse%20Shells)
+
+## SEC-335 Week 9
+[Exploiting Gloin](https://github.com/jamesgoode1/SEC-335-landing/blob/main/9.2%20exploiting%20gloin)
+
